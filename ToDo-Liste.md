@@ -3,7 +3,7 @@ Aufgabenliste
 1. 141162 Arrestzellen nur von Cops zu öffnen Scripten.
 2. 141162 Großer Raum Einrichtung für Ausbildung oder Besprechungsraum
 3. 141162 kleiner Raum mit innen Fenster als Verhör raum 
-4. Drogen nehmen Spript
+4. Drogen nehmen Script
 5. 122089 Shop muss Garage bekommen
 6. Rebellen Zentrale und Außenposten Spawns (Nur mit Rebellenlizenz)
 7. 091216 Rebellen zentrale muss alle Shops und Garagen bekommen
