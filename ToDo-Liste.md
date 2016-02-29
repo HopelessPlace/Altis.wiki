@@ -25,7 +25,17 @@ Aufgabenliste
 20. Cop, Civ, Rettungsdienst und Rebbelen Shops anpassen
 21. 156172 Krankenhaus hat kein NPC für Heilung
 22. Hochbahn von Athira zum Flughafen
-23. Spawnbonus Scripten 
+23. Spawnbonus Scripten
+24. MEK Hauptquartier mit drei Trainingsbereichen
+Das Hauptquartier ist zwischen Athira und Zentralbank
+Der erste Trainingsbereich ist ein long range schiessstand
+Der zweite ist eine Tankstelle als Ueberfalluebung
+Der dritte ist ein Haus mit Geiselszenario
+Dazu hat das MEK Hauptquartier einen Knast und ein Verhoerbuero.
+NPCs wie ueblich inklusive helipad
+25. Zivilisten sollen in der Lage sein aufgehobene Taser zu benutzen
+26. Polizisten sollen niederschlagbar sein
+27. Kabelbinder
 
 Stand: 29.02.2016
 Edit by IceCube
