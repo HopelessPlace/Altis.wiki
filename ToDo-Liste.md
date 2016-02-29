@@ -18,8 +18,14 @@ Aufgabenliste
 16. Athira neue Hauptstadt 139186 Gebäude entfernen und Marktplatz entfernen
 17. 089155 Radius 30 Random Spawn ohne Waffen
 18. Cop, Civ, Feuerwehr Rettungsdienst Skins für Personen
-
 19. Cop, Civ,Rettungsdienst Fhzg. Skins
 ![](http://www.fahrzeugbilder.de/1024/rettungswagen-rtw-freiwilligen-feuerwehr-moerserster-70247.jpg)
 ![](http://www.fahrzeugbilder.de/1024/rettungswagen-rtw-freiwilligen-feuerwehr-moers2-70250.jpg)
+
+20. Cop, Civ, Rettungsdienst und Rebbelen Shops anpassen
+21. 156172 Krankenhaus hat kein NPC für Heilung
+22. Hochbahn von Athira zum Flughafen 
+
+Stand: 29.02.2016
+Edit by IceCube
  
