@@ -1,4 +1,25 @@
 Aufgabenliste 
 
 1. 141162 Arrestzellen nur von Cops zu öffnen Scripten.
-2. 
+2. 141162 Großer Raum Einrichtung für Ausbildung oder Besprechungsraum
+3. 141162 kleiner Raum mit innen Fenster als Verhör raum 
+4. Drogen nehmen Spript
+5. 122089 Shop muss Garage bekommen
+6. Rebellen Zentrale und Außenposten Spawns (Nur mit Rebellenlizenz)
+7. 091216 Rebellen zentrale muss alle Shops und Garagen bekommen
+8. 107109 Checkpoint bauen und Mauer bis 111108
+9. Marihuana muss viel Geld bringen und nur mit Trucks transportierbar 
+10. Meth route auf Extasy erweitern und bei 166136 Extasyfabrik 
+11. 031128 Steg ans Ufer und Unterstand für Küstenwache
+12. Wachhäuschen bei 033129
+13. Straßenverengung und Zebrastreifen bei 036130
+14. 140186 Haus ersetzen mit Haus mit Glasfront in Richtung Osten
+15. Bei zuviel Geld oder einer Rebellenlizenz keine Kavalla Spawn Auswahl
+16. Athira neue Hauptstadt 139186 Gebäude entfernen und Marktplatz entfernen
+17. 089155 Radius 30 Random Spawn ohne Waffen
+18. Cop, Civ, Feuerwehr Rettungsdienst Skins für Personen
+
+19. Cop, Civ,Rettungsdienst Fhzg. Skins
+![](http://www.fahrzeugbilder.de/1024/rettungswagen-rtw-freiwilligen-feuerwehr-moerserster-70247.jpg)
+![](http://www.fahrzeugbilder.de/1024/rettungswagen-rtw-freiwilligen-feuerwehr-moers2-70250.jpg)
+ 
