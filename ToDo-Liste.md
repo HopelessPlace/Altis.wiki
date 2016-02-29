@@ -5,8 +5,14 @@ Aufgabenliste
 3. 141162 kleiner Raum mit innen Fenster als Verhör raum 
 4. Drogen nehmen Script
 5. 122089 Shop muss Garage bekommen
+DONE https://github.com/HopelessPlace/Altis/commit/294578c08f9083f90e36a1f7b4d701353e2f5c79
+
 6. Rebellen Zentrale und Außenposten Spawns (Nur mit Rebellenlizenz)
+DONE https://github.com/HopelessPlace/Altis/commit/294578c08f9083f90e36a1f7b4d701353e2f5c79
+
 7. 091216 Rebellen zentrale muss alle Shops und Garagen bekommen
+DONE https://github.com/HopelessPlace/Altis/commit/294578c08f9083f90e36a1f7b4d701353e2f5c79
+
 8. 107109 Checkpoint bauen und Mauer bis 111108
 9. Marihuana muss viel Geld bringen und nur mit Trucks transportierbar 
 10. Meth route auf Extasy erweitern und bei 166136 Extasyfabrik 
@@ -36,7 +42,3 @@ NPCs wie ueblich inklusive helipad
 25. Zivilisten sollen in der Lage sein aufgehobene Taser zu benutzen
 26. Polizisten sollen niederschlagbar sein
 27. Kabelbinder
-
-Stand: 29.02.2016
-Edit by IceCube
- 
