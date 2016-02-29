@@ -24,7 +24,8 @@ Aufgabenliste
 
 20. Cop, Civ, Rettungsdienst und Rebbelen Shops anpassen
 21. 156172 Krankenhaus hat kein NPC für Heilung
-22. Hochbahn von Athira zum Flughafen 
+22. Hochbahn von Athira zum Flughafen
+23. Spawnbonus Scripten 
 
 Stand: 29.02.2016
 Edit by IceCube
