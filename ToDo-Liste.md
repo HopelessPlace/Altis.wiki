@@ -43,3 +43,5 @@ NPCs wie ueblich inklusive helipad
 26. Polizisten sollen niederschlagbar sein
 27. Kabelbinder
 28. Ansteigender Paycheck um so länger du lebst.
+29. Krankenhaus bei N156W172 entfernen.
+30. Krankenhaus in Athira Bauen + extra Garagen für Fahrzeuge (im Kreis Bauen)
