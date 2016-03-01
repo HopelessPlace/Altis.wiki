@@ -52,3 +52,4 @@ NPCs wie ueblich inklusive helipad
 31. Polizei Z und I Inventar über Serverrestart speichern.
 32. Polizei EMP
 33. Strider GMG in Tränengas umscripten.
+34. Public Slots der Polizei löschen.
