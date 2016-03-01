@@ -42,3 +42,4 @@ NPCs wie ueblich inklusive helipad
 25. Zivilisten sollen in der Lage sein aufgehobene Taser zu benutzen
 26. Polizisten sollen niederschlagbar sein
 27. Kabelbinder
+28. Ansteigender Paycheck um so länger du lebst.
