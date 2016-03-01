@@ -53,3 +53,4 @@ NPCs wie ueblich inklusive helipad
 32. Polizei EMP
 33. Strider GMG in Tränengas umscripten.
 34. Public Slots der Polizei löschen.
+35. Kopfgeldjäger
