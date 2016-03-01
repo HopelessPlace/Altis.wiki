@@ -35,7 +35,7 @@ DONE https://github.com/HopelessPlace/Altis/commit/294578c08f9083f90e36a1f7b4d70
 20. Cop, Civ, Rettungsdienst und Rebbelen Shops anpassen
 21. 156172 Krankenhaus hat kein NPC für Heilung
 22. Hochbahn von Athira zum Flughafen
-23. Spawnbonus Scripten
+23. 
 24. MEK Hauptquartier mit drei Trainingsbereichen
 Das Hauptquartier ist zwischen Athira und Zentralbank
 Der erste Trainingsbereich ist ein long range schiessstand
@@ -46,7 +46,7 @@ NPCs wie ueblich inklusive helipad
 25. Zivilisten sollen in der Lage sein aufgehobene Taser zu benutzen
 26. Polizisten sollen niederschlagbar sein
 27. Kabelbinder
-28. Ansteigender Paycheck um so länger du lebst.
+28. Ansteigender Paycheck um so länger du lebst. Wird zurück gesetzt bei Tot und umloggen. Bleibt beim Reviven vom NA
 29. Krankenhaus bei N156W172 entfernen.
 30. Krankenhaus in Athira Bauen + extra Garagen für Fahrzeuge (im Kreis Bauen)
 31. Polizei Z und I Inventar über Serverrestart speichern.
