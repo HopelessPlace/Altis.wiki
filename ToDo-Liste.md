@@ -27,6 +27,10 @@ DONE https://github.com/HopelessPlace/Altis/commit/294578c08f9083f90e36a1f7b4d70
 19. Cop, Civ,Rettungsdienst Fhzg. Skins
 ![](http://www.fahrzeugbilder.de/1024/rettungswagen-rtw-freiwilligen-feuerwehr-moerserster-70247.jpg)
 ![](http://www.fahrzeugbilder.de/1024/rettungswagen-rtw-freiwilligen-feuerwehr-moers2-70250.jpg)
+![](http://bc02.rp-online.de/polopoly_fs/polizei-koeln-leverkusen-pp-koeln-walter-1.5566605.1447774095!httpImage/1142865096.jpg_gen/derivatives/d950x950/1142865096.jpg)
+![](http://www.muenster-journal.de/wp-content/uploads/DSC01335.jpg)
+![](http://cdn.bimmertoday.de/wp-content/uploads/2015/11/Polizei-BMW-3er-Touring-F31-LCI-NRW-08.jpg)
+![](http://cdn.bimmertoday.de/wp-content/uploads/2015/11/Polizei-BMW-3er-Touring-F31-LCI-NRW-09.jpg)
 
 20. Cop, Civ, Rettungsdienst und Rebbelen Shops anpassen
 21. 156172 Krankenhaus hat kein NPC für Heilung
@@ -45,3 +49,4 @@ NPCs wie ueblich inklusive helipad
 28. Ansteigender Paycheck um so länger du lebst.
 29. Krankenhaus bei N156W172 entfernen.
 30. Krankenhaus in Athira Bauen + extra Garagen für Fahrzeuge (im Kreis Bauen)
+31. 
