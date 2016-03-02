@@ -6,7 +6,7 @@ Aufgabenliste
 
 3. 141162 kleiner Raum mit innen Fenster als Verhör raum 
 
-P 4. Drogen nehmen Script
+4. Drogen nehmen Script !P!
 
 5. 122089 Shop muss Garage bekommen
 DONE https://github.com/HopelessPlace/Altis/commit/294578c08f9083f90e36a1f7b4d701353e2f5c79
@@ -17,7 +17,7 @@ DONE https://github.com/HopelessPlace/Altis/commit/294578c08f9083f90e36a1f7b4d70
 7. 091216 Rebellen zentrale muss alle Shops und Garagen bekommen
 DONE https://github.com/HopelessPlace/Altis/commit/294578c08f9083f90e36a1f7b4d701353e2f5c79
 
-P 8. 107109 Checkpoint bauen und Mauer bis 111108
+8. 107109 Checkpoint bauen und Mauer bis 111108 !P!
 
 9. Marihuana muss viel Geld bringen und nur mit Trucks transportierbar 
 
@@ -31,15 +31,15 @@ P 8. 107109 Checkpoint bauen und Mauer bis 111108
 
 14. 140186 Haus ersetzen mit Haus mit Glasfront in Richtung Osten
 
-P 15. Bei zuviel Geld oder einer Rebellenlizenz keine Kavalla Spawn Auswahl
+15. Bei zuviel Geld oder einer Rebellenlizenz keine Kavalla Spawn Auswahl !P!
 
-P 16. Athira neue Hauptstadt 139186 Gebäude entfernen und Marktplatz entfernen
+16. Athira neue Hauptstadt 139186 Gebäude entfernen und Marktplatz entfernen !P!
 
 17. 089155 Radius 30 Random Spawn ohne Waffen
 
-P 18. Cop, Civ, Feuerwehr Rettungsdienst Skins für Personen
+18. Cop, Civ, Feuerwehr Rettungsdienst Skins für Personen !P!
 
-P 19. Cop, Civ,Rettungsdienst Fhzg. Skins
+19. Cop, Civ,Rettungsdienst Fhzg. Skins !P!
 ![](http://www.fahrzeugbilder.de/1024/rettungswagen-rtw-freiwilligen-feuerwehr-moerserster-70247.jpg)
 ![](http://www.fahrzeugbilder.de/1024/rettungswagen-rtw-freiwilligen-feuerwehr-moers2-70250.jpg)
 ![](http://files.bos-fahrzeuge.info/vehicles/photos/6/f/c/6/349190-large.jpg)
@@ -47,7 +47,7 @@ P 19. Cop, Civ,Rettungsdienst Fhzg. Skins
 ![](http://cdn.bimmertoday.de/wp-content/uploads/2015/11/Polizei-BMW-3er-Touring-F31-LCI-NRW-08.jpg)
 ![](http://cdn.bimmertoday.de/wp-content/uploads/2015/11/Polizei-BMW-3er-Touring-F31-LCI-NRW-09.jpg)
 
-P 20. Cop, Civ, Rettungsdienst und Rebbelen Shops anpassen
+20. Cop, Civ, Rettungsdienst und Rebbelen Shops anpassen !P!
 
 21. 156172 Krankenhaus hat kein NPC für Heilung
 
@@ -63,24 +63,24 @@ Der dritte ist ein Haus mit Geiselszenario
 Dazu hat das MEK Hauptquartier einen Knast und ein Verhoerbuero.
 NPCs wie ueblich inklusive helipad
 
-P 25. Zivilisten sollen in der Lage sein aufgehobene Taser zu benutzen
+25. Zivilisten sollen in der Lage sein aufgehobene Taser zu benutzen !P!
 
-P 26. Polizisten sollen niederschlagbar sein
+26. Polizisten sollen niederschlagbar sein !P!
 
-P 27. Kabelbinder
+27. Kabelbinder !P!
 
-P 28. Ansteigender Paycheck um so länger du lebst. Wird zurück gesetzt bei Tot und umloggen. Bleibt beim Reviven vom NA
+28. Ansteigender Paycheck um so länger du lebst. Wird zurück gesetzt bei Tot und umloggen. Bleibt beim Reviven vom NA !P!
 
-P 29. Krankenhaus bei N156W172 entfernen.
+29. Krankenhaus bei N156W172 entfernen. !P!
 
-P 30. Krankenhaus in Athira Bauen + extra Garagen für Fahrzeuge (im Kreis Bauen)
+30. Krankenhaus in Athira Bauen + extra Garagen für Fahrzeuge (im Kreis Bauen) !P!
 
 31. Polizei Z und I Inventar über Serverrestart speichern.
 
-P 32. Polizei EMP
+32. Polizei EMP !P!
 
 33. Strider GMG in Tränengas umscripten.
 
-P 34. Public Slots der Polizei löschen.
+34. Public Slots der Polizei löschen. !P!
 
 35. Kopfgeldjäger (möglichkeit zum einbinden finden)
