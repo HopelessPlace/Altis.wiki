@@ -48,9 +48,13 @@ P 19. Cop, Civ,Rettungsdienst Fhzg. Skins
 ![](http://cdn.bimmertoday.de/wp-content/uploads/2015/11/Polizei-BMW-3er-Touring-F31-LCI-NRW-09.jpg)
 
 P 20. Cop, Civ, Rettungsdienst und Rebbelen Shops anpassen
+
 21. 156172 Krankenhaus hat kein NPC für Heilung
+
 22. Hochbahn von Athira zum Flughafen
+
 23. 
+
 24. MEK Hauptquartier mit drei Trainingsbereichen
 Das Hauptquartier ist zwischen Athira und Zentralbank
 Der erste Trainingsbereich ist ein long range schiessstand
@@ -58,14 +62,25 @@ Der zweite ist eine Tankstelle als Ueberfalluebung
 Der dritte ist ein Haus mit Geiselszenario
 Dazu hat das MEK Hauptquartier einen Knast und ein Verhoerbuero.
 NPCs wie ueblich inklusive helipad
+
 P 25. Zivilisten sollen in der Lage sein aufgehobene Taser zu benutzen
+
 P 26. Polizisten sollen niederschlagbar sein
+
 P 27. Kabelbinder
+
 P 28. Ansteigender Paycheck um so länger du lebst. Wird zurück gesetzt bei Tot und umloggen. Bleibt beim Reviven vom NA
+
 P 29. Krankenhaus bei N156W172 entfernen.
+
 P 30. Krankenhaus in Athira Bauen + extra Garagen für Fahrzeuge (im Kreis Bauen)
+
 31. Polizei Z und I Inventar über Serverrestart speichern.
+
 P 32. Polizei EMP
+
 33. Strider GMG in Tränengas umscripten.
+
 P 34. Public Slots der Polizei löschen.
+
 35. Kopfgeldjäger (möglichkeit zum einbinden finden)
