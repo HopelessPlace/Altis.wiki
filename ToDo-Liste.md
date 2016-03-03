@@ -84,3 +84,5 @@ NPCs wie ueblich inklusive helipad
 34. Public Slots der Polizei löschen. !P!
 
 35. Kopfgeldjäger (möglichkeit zum einbinden finden)
+
+36. ATM für Supporter/Moderatoren
