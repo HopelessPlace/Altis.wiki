@@ -53,7 +53,7 @@ DONE https://github.com/HopelessPlace/Altis/commit/294578c08f9083f90e36a1f7b4d70
 
 22. Hochbahn von Athira zum Flughafen
 
-23. 
+23. adac heli modell auf geschlossen ändern
 
 24. MEK Hauptquartier mit drei Trainingsbereichen
 Das Hauptquartier ist zwischen Athira und Zentralbank
