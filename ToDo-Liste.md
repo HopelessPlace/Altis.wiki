@@ -32,7 +32,7 @@ Aufgabenliste
 ![](http://cdn.bimmertoday.de/wp-content/uploads/2015/11/Polizei-BMW-3er-Touring-F31-LCI-NRW-08.jpg)
 ![](http://cdn.bimmertoday.de/wp-content/uploads/2015/11/Polizei-BMW-3er-Touring-F31-LCI-NRW-09.jpg)
 
-20. Civ, Rettungsdienst und Rebbelen Shops anpassen !P!
+20. Civ, Rettungsdienst und Rebbelen Shops anpassen !P! Balu
 
 21. 156172 Krankenhaus hat kein NPC für Heilung
 
@@ -48,9 +48,9 @@ Der dritte ist ein Haus mit Geiselszenario
 Dazu hat das MEK Hauptquartier einen Knast und ein Verhoerbuero.
 NPCs wie ueblich inklusive helipad
 
-25. Zivilisten sollen in der Lage sein aufgehobene Taser zu benutzen !P!
+25. Zivilisten sollen in der Lage sein aufgehobene Taser zu benutzen !P! Balu
 
-26. Polizisten sollen niederschlagbar sein !P!
+26. Polizisten sollen niederschlagbar sein !P! Balu
 
 27. Kabelbinder !P!
 
