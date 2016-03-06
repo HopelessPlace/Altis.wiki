@@ -8,18 +8,7 @@ Aufgabenliste
 
 4. Drogen nehmen Script !P!
 
-5. 122089 Shop muss Garage bekommen
-DONE https://github.com/HopelessPlace/Altis/commit/294578c08f9083f90e36a1f7b4d701353e2f5c79
-
-6. Rebellen Zentrale und Außenposten Spawns (Nur mit Rebellenlizenz)
-DONE https://github.com/HopelessPlace/Altis/commit/294578c08f9083f90e36a1f7b4d701353e2f5c79
-
-7. 091216 Rebellen zentrale muss alle Shops und Garagen bekommen
-DONE https://github.com/HopelessPlace/Altis/commit/294578c08f9083f90e36a1f7b4d701353e2f5c79
-
-8. 107109 Checkpoint bauen und Mauer bis 111108 !P!
-
-9. Marihuana muss viel Geld bringen und nur mit Trucks transportierbar 
+9. Marihuana muss viel Geld bringen und Marihuana Verarbeiter+Marker entfernen !P!
 
 10. Meth route auf Extasy erweitern und bei 166136 Extasyfabrik 
 
@@ -31,15 +20,11 @@ DONE https://github.com/HopelessPlace/Altis/commit/294578c08f9083f90e36a1f7b4d70
 
 14. 140186 Haus ersetzen mit Haus mit Glasfront in Richtung Osten
 
-15. Bei zuviel Geld oder einer Rebellenlizenz keine Kavalla Spawn Auswahl !P!
-
-16. Athira neue Hauptstadt 139186 Gebäude entfernen und Marktplatz entfernen !P!
-
 17. 089155 Radius 30 Random Spawn ohne Waffen
 
-18. Cop, Civ, Feuerwehr Rettungsdienst Skins für Personen !P!
+18. Civ Skins für Personen !P!
 
-19. Cop, Civ,Rettungsdienst Fhzg. Skins !P!
+19. Civ,Rettungsdienst Fhzg. Skins !P!
 ![](http://www.fahrzeugbilder.de/1024/rettungswagen-rtw-freiwilligen-feuerwehr-moerserster-70247.jpg)
 ![](http://www.fahrzeugbilder.de/1024/rettungswagen-rtw-freiwilligen-feuerwehr-moers2-70250.jpg)
 ![](http://files.bos-fahrzeuge.info/vehicles/photos/6/f/c/6/349190-large.jpg)
@@ -47,7 +32,7 @@ DONE https://github.com/HopelessPlace/Altis/commit/294578c08f9083f90e36a1f7b4d70
 ![](http://cdn.bimmertoday.de/wp-content/uploads/2015/11/Polizei-BMW-3er-Touring-F31-LCI-NRW-08.jpg)
 ![](http://cdn.bimmertoday.de/wp-content/uploads/2015/11/Polizei-BMW-3er-Touring-F31-LCI-NRW-09.jpg)
 
-20. Cop, Civ, Rettungsdienst und Rebbelen Shops anpassen !P!
+20. Civ, Rettungsdienst und Rebbelen Shops anpassen !P!
 
 21. 156172 Krankenhaus hat kein NPC für Heilung
 
@@ -73,20 +58,18 @@ NPCs wie ueblich inklusive helipad
 
 29. Krankenhaus bei N156W172 entfernen. !P!
 
-30. Krankenhaus in Athira Bauen + extra Garagen für Fahrzeuge (im Kreis Bauen) !P!
-
-31. Polizei Z und I Inventar über Serverrestart speichern.
+39. Medic Essen und Trinken Shop !P!
 
 32. Polizei EMP !P!
 
 33. Strider GMG in Tränengas umscripten.
-
-34. Public Slots der Polizei löschen. !P!
-
-35. Kopfgeldjäger (möglichkeit zum einbinden finden)
 
 36. ATM für Supporter/Moderatoren
 
 37. Werbevideo
 
 38. KH Athira Treppenhaus Mauer
+
+
+
+35. Kopfgeldjäger (möglichkeit zum einbinden finden)
