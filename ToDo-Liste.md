@@ -86,3 +86,7 @@ NPCs wie ueblich inklusive helipad
 35. Kopfgeldjäger (möglichkeit zum einbinden finden)
 
 36. ATM für Supporter/Moderatoren
+
+37. Werbevideo
+
+38. 
