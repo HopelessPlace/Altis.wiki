@@ -10,6 +10,8 @@ Aufgabenliste
 
 5. Tankstellen ausrauben !P! https://www.global-gamer.com/home/wbb/index.php/Thread/29-Tutorial-Tankstellen-Shops-ausrauben-Schwierigkeitsgrad-2/
 
+6. Skillsystem http://www.altisliferpg.com/topic/8095-howto-papabears-persistent-proficiency-system/
+
 9. Marihuana muss viel Geld bringen und Marihuana Verarbeiter+Marker entfernen !P!
 
 10. Meth route auf Extasy erweitern und bei 166136 Extasyfabrik 
