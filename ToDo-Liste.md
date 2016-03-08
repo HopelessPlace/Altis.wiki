@@ -52,17 +52,11 @@ NPCs wie ueblich inklusive helipad
 
 25. Zivilisten sollen in der Lage sein aufgehobene Taser zu benutzen !P! Balu
 
-26. Polizisten sollen niederschlagbar sein !P! Balu
-
 27. Kabelbinder !P!
 
 28. Ansteigender Paycheck um so länger du lebst. Wird zurück gesetzt bei Tot und umloggen. Bleibt beim Reviven vom NA !P!
 
 29. Krankenhaus bei N156W172 entfernen. !P!
-
-39. Medic Essen und Trinken Shop !P!
-
-32. Polizei EMP !P!
 
 33. Strider GMG in Tränengas umscripten.
 
