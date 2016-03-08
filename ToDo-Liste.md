@@ -6,7 +6,7 @@ Aufgabenliste
 
 3. 141162 kleiner Raum mit innen Fenster als Verhör raum 
 
-4. Drogen nehmen Script !P!
+4. Drogen nehmen Script
 
 5. Tankstellen ausrauben !P! https://www.global-gamer.com/home/wbb/index.php/Thread/29-Tutorial-Tankstellen-Shops-ausrauben-Schwierigkeitsgrad-2/
 
