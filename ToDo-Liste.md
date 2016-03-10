@@ -24,7 +24,7 @@ Aufgabenliste
 
 20. Civ, Rettungsdienst und Rebellen Shops anpassen !P! Balu
 
-5. Tankstellen ausrauben !P! https://www.global-gamer.com/home/wbb/index.php/Thread/29-Tutorial-Tankstellen-Shops-ausrauben-Schwierigkeitsgrad-2/
+5. Tankstellen ausrauben !P! https://www.global-gamer.com/home/wbb/index.php/Thread/29-Tutorial-Tankstellen-Shops-ausrauben-Schwierigkeitsgrad-2/ [IceCube]
 
 9. Marihuana muss viel Geld bringen !P!
 Marihuana Verarbeiter bleibt da (da Gangpreis viel zu hoch fuer Gang Hideout mit Marihuana Verarbeiter).
