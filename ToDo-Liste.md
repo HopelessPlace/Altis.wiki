@@ -1,7 +1,5 @@
 Aufgabenliste 
 
-25. Zivilisten sollen in der Lage sein aufgehobene Taser zu benutzen !P! Balu
-
 27. Kabelbinder !P!
 
 28. Ansteigender Paycheck um so länger du lebst. Wird zurück gesetzt bei Tot und umloggen. Bleibt beim Reviven vom NA !P!
@@ -21,8 +19,6 @@ Aufgabenliste
 ![](http://www.muenster-journal.de/wp-content/uploads/DSC01335.jpg)
 ![](http://cdn.bimmertoday.de/wp-content/uploads/2015/11/Polizei-BMW-3er-Touring-F31-LCI-NRW-08.jpg)
 ![](http://cdn.bimmertoday.de/wp-content/uploads/2015/11/Polizei-BMW-3er-Touring-F31-LCI-NRW-09.jpg)
-
-20. Civ, Rettungsdienst und Rebellen Shops anpassen !P! Balu
 
 5. Tankstellen ausrauben !P! https://www.global-gamer.com/home/wbb/index.php/Thread/29-Tutorial-Tankstellen-Shops-ausrauben-Schwierigkeitsgrad-2/ [IceCube]
 
