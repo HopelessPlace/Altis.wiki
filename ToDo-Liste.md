@@ -4,7 +4,7 @@ Aufgabenliste
 
 28. Ansteigender Paycheck um so länger du lebst. Wird zurück gesetzt bei Tot und umloggen. Bleibt beim Reviven vom NA !P!
 
-29. Krankenhaus bei N156W172 entfernen. !P!
+29. Wenn man einem anderen spieler den schlüssel gibt, darf die abfrage nicht kommen!
 
 18. Civ Skins für Personen !P!
 
