@@ -1,5 +1,7 @@
 Aufgabenliste 
 
+1. Rucksäcke der Cops unsichtbar!
+
 27. Kabelbinder !P!
 
 28. Ansteigender Paycheck um so länger du lebst. Wird zurück gesetzt bei Tot und umloggen. Bleibt beim Reviven vom NA !P!
