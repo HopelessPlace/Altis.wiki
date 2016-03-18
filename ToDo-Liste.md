@@ -16,13 +16,13 @@ Aufgabenliste
 
 18. Civ Skins für Personen !P!
 
-19.a. Civ Fahrzeugskins !P!
+19. Civ Fahrzeugskins !P!
 
-19.b. Rettungsdienst Fhzg. Skins !P!
+19. Rettungsdienst Fhzg. Skins !P!
 ![](http://www.fahrzeugbilder.de/1024/rettungswagen-rtw-freiwilligen-feuerwehr-moerserster-70247.jpg)
 ![](http://www.fahrzeugbilder.de/1024/rettungswagen-rtw-freiwilligen-feuerwehr-moers2-70250.jpg)
 
-19.c. Polizei Fhzg. Skins !P!
+19. Polizei Fhzg. Skins !P!
 ![](http://files.bos-fahrzeuge.info/vehicles/photos/6/f/c/6/349190-large.jpg)
 ![](http://www.muenster-journal.de/wp-content/uploads/DSC01335.jpg)
 ![](http://cdn.bimmertoday.de/wp-content/uploads/2015/11/Polizei-BMW-3er-Touring-F31-LCI-NRW-08.jpg)
