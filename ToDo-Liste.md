@@ -8,7 +8,7 @@ Aufgabenliste
 
 4. Für Benzin bezahlen
 
-5. lockpicks für cops
+5. lockpicks für cops mit logik: mindestens ein zivilist vor ort (kann eigentuemer des autos sein), zwei polizisten vor ort, einer mindestens level 4
 
 27. Kabelbinder !P!
 
