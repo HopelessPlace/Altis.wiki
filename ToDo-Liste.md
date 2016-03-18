@@ -4,6 +4,10 @@ Aufgabenliste
 
 2. civs müssen bei inhaftierung ihr koplette gear verlieren
 
+3. Script Tankstellen durchnummerieren
+
+4. Für Benzin bezahlen
+
 27. Kabelbinder !P!
 
 29. Wenn man einem anderen spieler den schlüssel gibt, darf die abfrage nicht kommen!
