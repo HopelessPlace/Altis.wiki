@@ -1,10 +1,6 @@
 Aufgabenliste 
 
-1. Rucksäcke der Cops unsichtbar!
-
 27. Kabelbinder !P!
-
-28. Ansteigender Paycheck um so länger du lebst. Wird zurück gesetzt bei Tot und umloggen. Bleibt beim Reviven vom NA !P!
 
 29. Wenn man einem anderen spieler den schlüssel gibt, darf die abfrage nicht kommen!
 
@@ -21,13 +17,6 @@ Aufgabenliste
 ![](http://www.muenster-journal.de/wp-content/uploads/DSC01335.jpg)
 ![](http://cdn.bimmertoday.de/wp-content/uploads/2015/11/Polizei-BMW-3er-Touring-F31-LCI-NRW-08.jpg)
 ![](http://cdn.bimmertoday.de/wp-content/uploads/2015/11/Polizei-BMW-3er-Touring-F31-LCI-NRW-09.jpg)
-
-5. Tankstellen ausrauben !P! https://www.global-gamer.com/home/wbb/index.php/Thread/29-Tutorial-Tankstellen-Shops-ausrauben-Schwierigkeitsgrad-2/ [IceCube]
-
-9. Marihuana muss viel Geld bringen !P!
-Marihuana Verarbeiter bleibt da (da Gangpreis viel zu hoch fuer Gang Hideout mit Marihuana Verarbeiter).
-
-
 
 1. 141162 Arrestzellen nur von Cops zu öffnen Scripten.
 
@@ -47,13 +36,9 @@ Marihuana Verarbeiter bleibt da (da Gangpreis viel zu hoch fuer Gang Hideout mit
 
 13. Straßenverengung und Zebrastreifen bei 036130
 
-14. 140186 Haus ersetzen mit Haus mit Glasfront in Richtung Osten
-
 17. 089155 Radius 30 Random Spawn ohne Waffen
 
 22. Hochbahn von Athira zum Flughafen
-
-23. adac heli modell auf geschlossen ändern
 
 24. MEK Hauptquartier mit drei Trainingsbereichen
 Das Hauptquartier ist zwischen Athira und Zentralbank
@@ -68,5 +53,3 @@ NPCs wie ueblich inklusive helipad
 36. ATM für Supporter/Moderatoren
 
 37. Werbevideo
-
-35. Kopfgeldjäger (möglichkeit zum einbinden finden)
