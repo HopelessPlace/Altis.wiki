@@ -8,6 +8,8 @@ Aufgabenliste
 
 4. Für Benzin bezahlen
 
+5. lockpicks für cops
+
 27. Kabelbinder !P!
 
 29. Wenn man einem anderen spieler den schlüssel gibt, darf die abfrage nicht kommen!
