@@ -2,6 +2,8 @@ Aufgabenliste
 
 1. belohnung der cops bei festnahmen muss vom civ abgezohgen werden
 
+2. civs müssen bei inhaftierung ihr koplette gear verlieren
+
 27. Kabelbinder !P!
 
 29. Wenn man einem anderen spieler den schlüssel gibt, darf die abfrage nicht kommen!
