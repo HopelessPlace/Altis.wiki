@@ -1,5 +1,9 @@
 Aufgabenliste 
 
+1. !P! Polizeiregeln anpassen: http://www.hop-gaming.de/forum/showthread.php?tid=13
+
+Es muessen mindestens 2 Cops sein (Vier Augen regel), davon muss mindestens einer ein Erster Hauptkommissar vor Ort sein *UND* es muss zusaetzlich ein Zivilist (kein medic und kein cop) als Zeuge anwesend sein (dies kann auch derjenige sein dessen fahrzeug durchsucht wird).
+
 1. belohnung der cops bei festnahmen muss vom civ abgezohgen werden
 
 2. civs müssen bei inhaftierung ihr koplette gear verlieren
